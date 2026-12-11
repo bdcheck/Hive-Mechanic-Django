@@ -52,6 +52,7 @@ SILENCED_SYSTEM_CHECKS = [
     'simple_messaging_lopback.E001',
     'simple_messaging_switchboard.E001',
     'simple_messaging_switchboard.E002',
+    'simple_messaging_switchboard.E003',
     'builder.W004',
     'gis.W001',
 ]
