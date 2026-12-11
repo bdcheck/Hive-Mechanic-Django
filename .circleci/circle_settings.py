@@ -53,6 +53,7 @@ SILENCED_SYSTEM_CHECKS = [
     'simple_messaging_switchboard.E001',
     'simple_messaging_switchboard.E002',
     'builder.W004',
+    'gis.W001',
 ]
 
 PDK_DASHBOARD_ENABLED = True
