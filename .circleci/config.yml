@@ -35,7 +35,7 @@ jobs:
       - checkout
       - node/install:
           node-version: '24.13'
-      - browser-tools/install-browser-tools
+      - browser-tools/install_browser_tools
       - run:
           name: Install NPM dependencies
           command: |
@@ -140,7 +140,7 @@ jobs:
       - checkout
       - node/install:
           node-version: '24.13'
-      - browser-tools/install-browser-tools
+      - browser-tools/install_browser_tools
       - run:
           name: Install NPM dependencies
           command: |
@@ -245,7 +245,7 @@ jobs:
       - checkout
       - node/install:
           node-version: '24.13'
-      - browser-tools/install-browser-tools
+      - browser-tools/install_browser_tools
       - run:
           name: Install NPM dependencies
           command: |
@@ -346,7 +346,7 @@ jobs:
       - checkout
       - node/install:
           node-version: '24.13'
-      - browser-tools/install-browser-tools
+      - browser-tools/install_browser_tools
       - run:
           name: Install NPM dependencies
           command: |
@@ -447,7 +447,7 @@ jobs:
       - checkout
       - node/install:
           node-version: '24.13'
-      - browser-tools/install-browser-tools
+      - browser-tools/install_browser_tools
       - run:
           name: Install NPM dependencies
           command: |
