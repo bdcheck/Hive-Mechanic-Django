@@ -1,0 +1,19 @@
+# Change my.hivemechanic.net to your site name in the mentions below.
+
+[Unit]
+Description=uWSGI instance to serve Hive Mechanic
+After=network.target
+
+[Service]
+User=ubuntu
+Group=www-data
+
+WorkingDirectory=/var/www/docker/my.hivemechanic.net/hivemechanic
+Environment="PATH=/var/www/docker/my.hivemechanic.net/venv/bin"
+ExecStart=/var/www/django/my.hivemechanic.net/venv/bin/uwsgi --ini /var/www/docker/my.hivemechanic.net/hivemechanic/uwsgi/hivemechanic.ini
+
+RuntimeMaxSec=14400s
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
